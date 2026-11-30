@@ -1,0 +1,6 @@
+{
+  "name": "MomWork",
+  "description": "A multilingual, voice-first skill development and employment platform empowering women and mothers toward financial independence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
