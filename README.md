@@ -1,16 +1,15 @@
 ## 🚀 MomWork – Live Demo
 
-https://mom-work.vercel.app
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+MomWork is an early-stage prototype designed to support women and mothers through skill development, career exploration, and employment-related resources.
 
-# Run and deploy your AI Studio app
+### Key Features
+- Voice Assistant
+- Skill Development
+- Job Exploration
+- User Profile Management
+- Language Preferences
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/c93799ea-6434-4715-a9f4-2c62c2489819
-
+*Note:* MomWork is a prototype developed for demonstration and hackathon evaluation purposes. It is not a fully operational employment service.
 ## Run Locally
 
 **Prerequisites:**  Node.js
