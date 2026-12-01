@@ -183,6 +183,27 @@ export default function App() {
       }}
       userName={profile.name}
     >
+      <div
+  role="alert"
+  className="mx-4 mt-3 rounded-lg border-2 border-amber-400 bg-amber-50 p-4 text-sm text-amber-950"
+>
+  <h3 className="mb-2 font-bold">
+    ⚠️ IMPORTANT NOTICE — PROTOTYPE UNDER DEVELOPMENT
+  </h3>
+
+  <p>
+    MomWork is an early-stage prototype developed for demonstration
+    and hackathon evaluation purposes. This platform is not fully
+    developed and has not been launched as a functional employment
+    service. Some features may be incomplete, simulated or unavailable.
+  </p>
+
+  <p className="mt-2">
+    No job placement or employment opportunity is guaranteed.
+    Please do not submit sensitive personal information or rely
+    on this prototype for employment decisions.
+  </p>
+</div>
       {activeSection === 'home' && (
         <HomeView
           language={language}
