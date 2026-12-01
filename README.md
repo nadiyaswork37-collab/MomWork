@@ -1,6 +1,6 @@
 ## 🚀 MomWork – Live Demo
 
-[🌐 Click here to explore MomWork](https://pressure-investigated-select-adware.trycloudflare.com/)
+https://mom-work.vercel.app
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
