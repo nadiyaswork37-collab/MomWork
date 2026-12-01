@@ -33,7 +33,15 @@ export default defineConfig(() => {
         '@': path.resolve(__dirname, '.'),
       },
     },
+    preview: {
+  allowedHosts: [
+    'pressure-investigated-select-adware.trycloudflare.com',
+    'copyrighted-discrimination-complimentary-andy.trycloudflare.com',
+    'involvement-cst-spider-prize.trycloudflare.com',
+  ],
+},
     server: {
+      allowedHosts: true,
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
